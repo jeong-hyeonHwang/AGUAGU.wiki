@@ -21,6 +21,5 @@
 ![AGUAGU_UIComponent004 001](https://user-images.githubusercontent.com/96641477/201489980-779d1f78-dedd-44fb-8a90-1475944048e8.png)
 - 사용자의 손의 위치가 변경됨에 따라 캐릭터, 아구아구의 위치가 변경된다.
 
-## 추가되어야하는 내용
-- [ ] 색상 변화
-- [ ] 아구아구 그리는 방법
+## AGUAGU Color Change
+![AGUAGU_UIComponent005](https://user-images.githubusercontent.com/96641477/201533363-3cff85b9-d1bb-40bf-a217-deec1e91f5a9.png)
